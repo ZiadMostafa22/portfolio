@@ -224,22 +224,6 @@ export default function ShowcaseSection({ lang }) {
                     {activeMedia.item[lang].title}
                   </h3>
 
-                  <div
-                    style={{
-                      background: 'var(--bg-soft)',
-                      padding: '14px 16px',
-                      borderRadius: '14px',
-                      fontSize: '0.9rem',
-                      fontWeight: 700,
-                      color: 'var(--pink-hover)',
-                    }}
-                  >
-                    <div style={{ fontSize: '0.74rem', opacity: 0.8, marginBottom: '4px' }}>
-                      {lang === 'en' ? 'Reel Preview' : 'معاينة الريل'}
-                    </div>
-                    {activeMedia.item[lang].hook}
-                  </div>
-
                   <p style={{ color: 'var(--ink-soft)', fontSize: '0.94rem', lineHeight: 1.65 }}>
                     {activeMedia.item[lang].caption}
                   </p>

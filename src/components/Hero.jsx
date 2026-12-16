@@ -35,11 +35,6 @@ export default function Hero({ lang }) {
       <div className="container" style={{ paddingBottom: '64px' }}>
         <div className="hero-bento">
           <div>
-            <div className="live-pill">
-              <span className="live-dot" aria-hidden="true" />
-              <span>{p.status}</span>
-            </div>
-
             <h1 className="hero-headline">
               {lang === 'en' ? (
                 <>
