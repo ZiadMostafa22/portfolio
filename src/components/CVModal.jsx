@@ -80,9 +80,7 @@ export default function CVModal({ lang, isOpen, onClose }) {
             <div style={{ fontSize: '0.88rem', color: 'var(--ink-soft)', textAlign: 'end' }}>
               <div>{raw.email}</div>
               <div dir="ltr">{raw.phone}</div>
-              <div>
-                {raw.instagramHandle} · {raw.tiktokHandle}
-              </div>
+              <div>{raw.linkedinHandle}</div>
             </div>
           </div>
 

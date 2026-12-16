@@ -1,37 +1,31 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ShowcaseSection from './components/ShowcaseSection';
 import CaseStudies from './components/CaseStudies';
 import ServicesSection from './components/ServicesSection';
 import ExperienceAndContact from './components/ExperienceAndContact';
-import CVModal from './components/CVModal';
 import { portfolioData } from './data/portfolioData';
 
 export default function App() {
-  const [lang, setLang] = useState('en');
-  const [cvOpen, setCvOpen] = useState(false);
+  const lang = 'en';
 
   useEffect(() => {
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    document.title =
-      lang === 'ar'
-        ? `${portfolioData.profile.ar.fullName} — مديرة سوشيال ميديا وصناعة محتوى`
-        : `${portfolioData.profile.en.fullName} — Social Media Manager & Content Creator`;
-  }, [lang]);
+    document.documentElement.lang = 'en';
+    document.documentElement.dir = 'ltr';
+    document.title = `${portfolioData.profile.en.fullName} — Social Media Manager & Content Creator`;
+  }, []);
 
   return (
     <div className="app-shell">
-      <Navbar lang={lang} setLang={setLang} />
+      <Navbar />
       <main>
-        <Hero lang={lang} onOpenCV={() => setCvOpen(true)} />
+        <Hero lang={lang} />
         <ShowcaseSection lang={lang} />
         <CaseStudies lang={lang} />
         <ServicesSection lang={lang} />
-        <ExperienceAndContact lang={lang} onOpenCV={() => setCvOpen(true)} />
+        <ExperienceAndContact lang={lang} />
       </main>
-      <CVModal lang={lang} isOpen={cvOpen} onClose={() => setCvOpen(false)} />
     </div>
   );
 }

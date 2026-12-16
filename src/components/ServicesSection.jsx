@@ -7,20 +7,11 @@ export default function ServicesSection({ lang }) {
   const [activeIdx, setActiveIdx] = useState(0);
   const current = ex.items[activeIdx];
 
-  const workflow =
-    lang === 'en'
-      ? [
-          { num: '01', title: 'Vibe & Audit', desc: 'Study your brand personality, competitors & audience pulse.' },
-          { num: '02', title: 'Shoot Day', desc: 'On-location filming inside your café, restaurant, or shop.' },
-          { num: '03', title: 'Edit & Trends', desc: 'Snappy CapCut edits, trending audio & aesthetic carousels.' },
-          { num: '04', title: 'Boost & Grow', desc: 'Turn top organic Reels into local Meta Ads & DM orders.' },
-        ]
-      : [
-          { num: '01', title: 'دراسة الروح والصفحة', desc: 'فهم شخصية المكان، المنافسين، وذوق الجمهور.' },
-          { num: '02', title: 'يوم التصوير الميداني', desc: 'تصوير حي جوه المطعم أو المحل بإضاءة وزوايا جذابة.' },
-          { num: '03', title: 'مونتاج وترندات', desc: 'تجهيز Reels سريعة وصور وكاروسيل بألوان مبهجة.' },
-          { num: '04', title: 'تمويل ونمو حقيقي', desc: 'تحويل أنجح الفيديوهات لإعلانات تجيب حجوزات وطلبات.' },
-        ];
+  const workflow = [
+    { num: '01', title: 'Vibe & Audit', desc: 'Study your brand personality, competitors & audience pulse.' },
+    { num: '02', title: 'Edit & Trends', desc: 'Snappy CapCut edits, trending audio & aesthetic carousels.' },
+    { num: '03', title: 'Boost & Grow', desc: 'Turn top organic Reels into local Meta Ads & DM orders.' },
+  ];
 
   return (
     <section id="services" className="services-section section">
@@ -81,14 +72,16 @@ export default function ServicesSection({ lang }) {
               {current.how}
             </p>
 
-            <ul className="service-deliverables">
-              {current.bullets.map((b) => (
-                <li key={b}>
-                  <CheckCircle2 size={15} color="#ff3b7f" style={{ flexShrink: 0 }} />
-                  <span>{b}</span>
-                </li>
-              ))}
-            </ul>
+            {current.bullets?.length > 0 && (
+              <ul className="service-deliverables">
+                {current.bullets.map((b) => (
+                  <li key={b}>
+                    <CheckCircle2 size={15} color="#ff3b7f" style={{ flexShrink: 0 }} />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
 
             <div
               style={{
@@ -98,15 +91,13 @@ export default function ServicesSection({ lang }) {
                 alignItems: 'center',
                 gap: '12px',
                 paddingTop: '16px',
+                marginTop: current.bullets?.length > 0 ? 0 : '22px',
                 borderTop: '1px solid var(--border)',
               }}
             >
               <span style={{ fontSize: '0.84rem', color: 'var(--ink-soft)', fontWeight: 600 }}>
                 {current.tools}
               </span>
-              <a href="#contact" className="btn btn-pink" style={{ padding: '10px 18px', fontSize: '0.82rem' }}>
-                {lang === 'en' ? 'Book This Service' : 'اطلبي هذه الخدمة'}
-              </a>
             </div>
           </div>
         </div>

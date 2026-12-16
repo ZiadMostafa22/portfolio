@@ -1,27 +1,31 @@
 import { ArrowUpRight, FileText, Play } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
-export default function Hero({ lang, onOpenCV }) {
+export default function Hero({ lang }) {
   const p = portfolioData.profile[lang];
   const raw = portfolioData.profile;
 
   const tickerItems =
     lang === 'en'
       ? [
-          'Brunch Cafés',
-          'Specialty Coffee',
-          'Gift Boutiques',
-          'Beauty Shops',
-          'Viral Reels & TikToks',
-          'Local Meta Ads',
+          'Wahet Atta Allah',
+          'Clash Burger',
+          'Dragon Burger',
+          'El-Wensh',
+          'Pizza Over',
+          'Eskimo',
+          'Broastaky',
+          'Abo Elkhier',
         ]
       : [
-          'مطاعم وكافيهات',
-          'القهوة المختصة',
-          'متاجر الهدايا',
-          'صفحات التجميل',
-          'فيديوهات Reels & TikTok',
-          'حملات إعلانية ممولة',
+          'واحة عطا الله',
+          'كلاش برجر',
+          'دراجون برجر',
+          'الونش',
+          'بيتزا أوفر',
+          'إسكيمو',
+          'بروستاكي',
+          'أبو الخير',
         ];
 
   const repeatedTicker = [...tickerItems, ...tickerItems];
@@ -62,26 +66,18 @@ export default function Hero({ lang, onOpenCV }) {
                 <span>{lang === 'en' ? 'Watch Reels & Posts' : 'شاهدي الفيديوهات والبوستات'}</span>
               </a>
 
-              <a href="#campaigns" className="btn btn-dark">
-                <span>{lang === 'en' ? 'Brand Case Studies' : 'نتائج الحملات'}</span>
-                <ArrowUpRight size={16} />
-              </a>
-
-              <button type="button" className="btn btn-soft" onClick={onOpenCV}>
+              <a
+                href={raw.cvUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-soft"
+              >
                 <FileText size={15} />
                 <span>{p.links.cv}</span>
-              </button>
+              </a>
             </div>
 
             <div className="social-quick-row">
-              <a href={raw.instagramUrl} target="_blank" rel="noreferrer" className="social-chip">
-                <span>Instagram · {raw.instagramHandle}</span>
-                <ArrowUpRight size={13} />
-              </a>
-              <a href={raw.tiktokUrl} target="_blank" rel="noreferrer" className="social-chip">
-                <span>TikTok · {raw.tiktokHandle}</span>
-                <ArrowUpRight size={13} />
-              </a>
               <a href={raw.linkedinUrl} target="_blank" rel="noreferrer" className="social-chip">
                 <span>LinkedIn</span>
                 <ArrowUpRight size={13} />
@@ -96,25 +92,25 @@ export default function Hero({ lang, onOpenCV }) {
 
             <div className="collage-side">
               <div className="mini-stat-card">
-                <div className="mini-stat-num">14M+</div>
+                <div className="mini-stat-num">947.5K</div>
                 <div className="mini-stat-lbl">
-                  {lang === 'en' ? 'Organic Views Across Pages' : 'مشاهدة عضوية لصفحات العملاء'}
+                  {lang === 'en' ? 'Facebook Reel Views' : 'مشاهدات ريلز فيسبوك'}
                 </div>
               </div>
 
               <div className="mini-stat-card" style={{ background: 'var(--bg-lavender)' }}>
                 <div className="mini-stat-num" style={{ color: '#6b46e5' }}>
-                  +310%
+                  8 Pages
                 </div>
                 <div className="mini-stat-lbl">
-                  {lang === 'en' ? 'Avg. Engagement Lift' : 'متوسط نمو التفاعل'}
+                  {lang === 'en' ? 'Local Restaurant Pages' : 'صفحات مطاعم محلية'}
                 </div>
               </div>
 
               <a href="#showcase" className="mini-reel-preview" aria-label="Jump to Reels showcase">
-                <img src="/images/case-restaurant.jpg" alt="Brunch Reel preview" />
+                <img src="/images/thumbs/wahet-atta-allah.jpg" alt="Wahet Atta Allah Reel preview" />
                 <div className="mini-reel-badge">
-                  <span>1.1M Views</span>
+                  <span>395K Views</span>
                   <Play size={12} fill="#ff3b7f" color="#ff3b7f" />
                 </div>
               </a>

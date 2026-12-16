@@ -1,17 +1,15 @@
-import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Film, Image as ImageIcon, Play, Upload, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { ArrowUpRight, Film, Image as ImageIcon, Play, X } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
+import ReelPreviewPlayer from './ReelPreviewPlayer';
 
 export default function ShowcaseSection({ lang }) {
   const s = portfolioData.showcase[lang];
   const [tab, setTab] = useState('all');
-  const [customReels, setCustomReels] = useState([]);
-  const [customPosts, setCustomPosts] = useState([]);
   const [activeMedia, setActiveMedia] = useState(null);
-  const fileInputRef = useRef(null);
 
-  const reels = [...customReels, ...portfolioData.showcase.reels];
-  const posts = [...customPosts, ...portfolioData.showcase.posts];
+  const reels = portfolioData.showcase.reels;
+  const posts = portfolioData.showcase.posts;
 
   useEffect(() => {
     const onKey = (e) => {
@@ -27,75 +25,6 @@ export default function ShowcaseSection({ lang }) {
     };
   }, [activeMedia]);
 
-  const handleLocalFilePick = (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const objectUrl = URL.createObjectURL(file);
-    const isVideo = file.type.startsWith('video/');
-
-    if (isVideo) {
-      const newReel = {
-        id: `local-reel-${Date.now()}`,
-        platform: 'Uploaded Video',
-        views: 'Live Preview',
-        thumb: null,
-        videoUrl: objectUrl,
-        externalUrl: '',
-        en: {
-          client: 'Your Local Video',
-          title: file.name,
-          hook: '“Previewing your video directly inside the Reels showcase.”',
-          caption:
-            'To save permanently on the website, copy this MP4 into public/videos/ and add its path in src/data/portfolioData.js.',
-          metrics: [
-            { label: 'Format', val: '9:16' },
-            { label: 'Status', val: 'Ready' },
-            { label: 'Type', val: 'MP4' },
-          ],
-        },
-        ar: {
-          client: 'فيديو من جهازك',
-          title: file.name,
-          hook: '«معاينة مباشرة للفيديو داخل معرض الـ Reels في البورتفوليو.»',
-          caption:
-            'لحفظ الفيديو بشكل دائم على الموقع، انسخيه داخل مجلد public/videos/ وأضيفي اسمه في ملف src/data/portfolioData.js.',
-          metrics: [
-            { label: 'المقاس', val: '9:16' },
-            { label: 'الحالة', val: 'جاهز' },
-            { label: 'النوع', val: 'فيديو' },
-          ],
-        },
-      };
-      setCustomReels((prev) => [newReel, ...prev]);
-      setActiveMedia({ kind: 'reel', item: newReel });
-    } else {
-      const newPost = {
-        id: `local-post-${Date.now()}`,
-        format: 'Uploaded Post',
-        image: objectUrl,
-        handle: portfolioData.profile.instagramHandle,
-        en: {
-          title: file.name,
-          caption:
-            'Live preview of your uploaded feed post! Copy this image into public/images/ and reference it in src/data/portfolioData.js to make it permanent.',
-          reach: 'Preview',
-          saves: 'Ready',
-        },
-        ar: {
-          title: file.name,
-          caption:
-            'معاينة فورية للبوست من جهازك! لحفظه بشكل دائم على الموقع، ضعي الصورة في مجلد public/images/ وأضيفيها في src/data/portfolioData.js.',
-          reach: 'معاينة',
-          saves: 'جاهز',
-        },
-      };
-      setCustomPosts((prev) => [newPost, ...prev]);
-      setActiveMedia({ kind: 'post', item: newPost });
-    }
-
-    e.target.value = '';
-  };
-
   return (
     <section id="showcase" className="section showcase-bg">
       <div className="container">
@@ -106,7 +35,7 @@ export default function ShowcaseSection({ lang }) {
           <h2 className="section-title">
             {lang === 'en' ? (
               <>
-                Reels, TikToks & <span className="italic-accent">Feed Posts</span>
+                Reels &amp; <span className="italic-accent">Feed Posts</span>
               </>
             ) : (
               <>
@@ -143,24 +72,6 @@ export default function ShowcaseSection({ lang }) {
               <span>{s.tabPosts}</span>
             </button>
           </div>
-
-          <div>
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept="video/*,image/*"
-              hidden
-              onChange={handleLocalFilePick}
-            />
-            <button
-              type="button"
-              className="btn btn-dark"
-              onClick={() => fileInputRef.current?.click()}
-            >
-              <Upload size={15} />
-              <span>{s.tryUploadBtn}</span>
-            </button>
-          </div>
         </div>
 
         {(tab === 'all' || tab === 'reels') && (
@@ -175,10 +86,10 @@ export default function ShowcaseSection({ lang }) {
                     className="reel-card"
                     onClick={() => setActiveMedia({ kind: 'reel', item: reel })}
                   >
-                    {reel.videoUrl ? (
-                      <video src={reel.videoUrl} muted playsInline preload="metadata" />
-                    ) : (
+                    {reel.thumb ? (
                       <img src={reel.thumb} alt={copy.title} />
+                    ) : (
+                      <video src={reel.videoUrl} muted playsInline preload="metadata" />
                     )}
 
                     <div className="reel-top">
@@ -244,12 +155,13 @@ export default function ShowcaseSection({ lang }) {
               <div className="media-modal-grid">
                 <div className="media-stage">
                   {activeMedia.item.videoUrl ? (
-                    <video
+                    <ReelPreviewPlayer
                       src={activeMedia.item.videoUrl}
-                      controls
-                      autoPlay
-                      playsInline
-                      style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                      poster={activeMedia.item.thumb}
+                      externalUrl={activeMedia.item.externalUrl}
+                      platform={activeMedia.item.platform}
+                      previewSeconds={activeMedia.item.previewSeconds ?? 10}
+                      lang={lang}
                     />
                   ) : (
                     <>
@@ -323,7 +235,7 @@ export default function ShowcaseSection({ lang }) {
                     }}
                   >
                     <div style={{ fontSize: '0.74rem', opacity: 0.8, marginBottom: '4px' }}>
-                      {lang === 'en' ? '3-Second Hook' : 'بداية الفيديو (Hook)'}
+                      {lang === 'en' ? 'Reel Preview' : 'معاينة الريل'}
                     </div>
                     {activeMedia.item[lang].hook}
                   </div>
@@ -360,7 +272,11 @@ export default function ShowcaseSection({ lang }) {
                       rel="noreferrer"
                       className="btn btn-pink"
                     >
-                      <span>{lang === 'en' ? 'Open Reel Link' : 'فتح رابط الفيديو'}</span>
+                      <span>
+                        {lang === 'en'
+                          ? `Watch Full Reel on ${activeMedia.item.platform || 'Platform'}`
+                          : `مشاهدة الريل كامل على ${activeMedia.item.platform || 'المنصة'}`}
+                      </span>
                       <ArrowUpRight size={15} />
                     </a>
                   )}
@@ -407,6 +323,26 @@ export default function ShowcaseSection({ lang }) {
                       </strong>
                     </div>
                   </div>
+
+                  {activeMedia.item.externalUrl && (
+                    <a
+                      href={activeMedia.item.externalUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn btn-pink"
+                    >
+                      <span>
+                        {activeMedia.item.externalUrl.includes('facebook.com')
+                          ? lang === 'en'
+                            ? 'View Post on Facebook'
+                            : 'عرض البوست على فيسبوك'
+                          : lang === 'en'
+                            ? 'View Post on Platform'
+                            : 'عرض البوست على المنصة'}
+                      </span>
+                      <ArrowUpRight size={15} />
+                    </a>
+                  )}
                 </div>
               </div>
             )}
