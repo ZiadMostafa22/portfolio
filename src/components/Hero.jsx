@@ -108,7 +108,10 @@ export default function Hero({ lang }) {
               </div>
 
               <a href="#showcase" className="mini-reel-preview" aria-label="Jump to Reels showcase">
-                <img src="/images/thumbs/wahet-atta-allah.jpg" alt="Wahet Atta Allah Reel preview" />
+                <img
+                  src={`${import.meta.env.BASE_URL}images/thumbs/wahet-atta-allah.jpg`}
+                  alt="Wahet Atta Allah Reel preview"
+                />
                 <div className="mini-reel-badge">
                   <span>395K Views</span>
                   <Play size={12} fill="#ff3b7f" color="#ff3b7f" />

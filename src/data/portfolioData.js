@@ -10,6 +10,8 @@
  * ============================================================================
  */
 
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const portfolioData = {
   brandMark: {
     en: 'LOGY',
@@ -17,10 +19,10 @@ export const portfolioData = {
   },
 
   profile: {
-    avatar: '/images/lojy.jpeg',
+    avatar: asset('images/lojy.jpeg'),
     email: 'logingad1@gmail.com',
     phone: '01272910703',
-    cvUrl: '/login-cv.pdf',
+    cvUrl: asset('login-cv.pdf'),
     linkedinHandle: 'in/login-gad',
     linkedinUrl:
       'https://www.linkedin.com/in/login-gad-391a02327?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
@@ -466,7 +468,7 @@ export const portfolioData = {
   caseStudies: [
     {
       id: 1,
-      image: '/images/Wahet Atta allah.jpeg',
+      image: asset('images/Wahet Atta allah.jpeg'),
       year: '2026',
       en: {
         client: 'Wahet Atta Allah',
@@ -539,7 +541,7 @@ export const portfolioData = {
     },
     {
       id: 2,
-      image: '/images/thumbs/clash-burger.jpg',
+      image: asset('images/thumbs/clash-burger.jpg'),
       year: '2026',
       en: {
         client: 'Clash Burger',
@@ -612,7 +614,7 @@ export const portfolioData = {
     },
     {
       id: 3,
-      image: '/images/Dragon Burger.jpeg',
+      image: asset('images/Dragon Burger.jpeg'),
       year: '2026',
       en: {
         client: 'Dragon Burger',
@@ -683,7 +685,7 @@ export const portfolioData = {
     },
     {
       id: 4,
-      image: '/images/El-Wensh.jpeg',
+      image: asset('images/El-Wensh.jpeg'),
       year: '2026',
       en: {
         client: 'El-Wensh',
@@ -788,8 +790,8 @@ export const portfolioData = {
         id: 'reel-wahet',
         platform: 'Facebook',
         views: '395K Views',
-        thumb: '/images/thumbs/wahet-atta-allah.jpg',
-        videoUrl: '/videos/Wahet atta allah.mp4',
+        thumb: asset('images/thumbs/wahet-atta-allah.jpg'),
+        videoUrl: asset('videos/Wahet atta allah.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1Fq8NnuXvm',
         en: {
@@ -821,8 +823,8 @@ export const portfolioData = {
         id: 'reel-clash',
         platform: 'Facebook',
         views: '262K Views',
-        thumb: '/images/thumbs/clash-burger.jpg',
-        videoUrl: '/videos/Clash Burger.mp4',
+        thumb: asset('images/thumbs/clash-burger.jpg'),
+        videoUrl: asset('videos/Clash Burger.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1APCbVdC2g',
         en: {
@@ -854,8 +856,8 @@ export const portfolioData = {
         id: 'reel-elwensh',
         platform: 'Facebook',
         views: '100K Views',
-        thumb: '/images/thumbs/el-wensh.jpg',
-        videoUrl: '/videos/El-Wensh.mp4',
+        thumb: asset('images/thumbs/el-wensh.jpg'),
+        videoUrl: asset('videos/El-Wensh.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1AB9GKDvAW',
         en: {
@@ -887,8 +889,8 @@ export const portfolioData = {
         id: 'reel-pizza-over',
         platform: 'Facebook',
         views: '78K Views',
-        thumb: '/images/thumbs/pizza-over.jpg',
-        videoUrl: '/videos/Pizza Over.mp4',
+        thumb: asset('images/thumbs/pizza-over.jpg'),
+        videoUrl: asset('videos/Pizza Over.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1AKzYngLYi',
         en: {
@@ -920,8 +922,8 @@ export const portfolioData = {
         id: 'reel-eskimo',
         platform: 'Facebook',
         views: '70.3K Views',
-        thumb: '/images/thumbs/eskimo.jpg',
-        videoUrl: '/videos/Eskimo.mp4',
+        thumb: asset('images/thumbs/eskimo.jpg'),
+        videoUrl: asset('videos/Eskimo.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1FEHPjabCW',
         en: {
@@ -953,8 +955,8 @@ export const portfolioData = {
         id: 'reel-broastaky',
         platform: 'Facebook',
         views: '23.2K Views',
-        thumb: '/images/thumbs/broastaky.jpg',
-        videoUrl: '/videos/Broastaky.mp4',
+        thumb: asset('images/thumbs/broastaky.jpg'),
+        videoUrl: asset('videos/Broastaky.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1EFzkxLMW6',
         en: {
@@ -986,8 +988,8 @@ export const portfolioData = {
         id: 'reel-abo-elkhier',
         platform: 'Facebook',
         views: '19K Views',
-        thumb: '/images/thumbs/abo-elkhier.jpg',
-        videoUrl: '/videos/Abo elkhier.mp4',
+        thumb: asset('images/thumbs/abo-elkhier.jpg'),
+        videoUrl: asset('videos/Abo elkhier.mp4'),
         previewSeconds: 10,
         externalUrl: 'https://www.facebook.com/share/r/1EHhrKYFua',
         en: {
@@ -1021,7 +1023,7 @@ export const portfolioData = {
       {
         id: 'post-dragon-burger',
         format: 'Facebook Post',
-        image: '/images/Dragon Burger.jpeg',
+        image: asset('images/Dragon Burger.jpeg'),
         handle: 'Dragon Burger',
         externalUrl: 'https://www.facebook.com/share/p/1AEK3cqfW8',
         en: {
@@ -1042,7 +1044,7 @@ export const portfolioData = {
       {
         id: 'post-el-wensh',
         format: 'Facebook Post',
-        image: '/images/El-Wensh.jpeg',
+        image: asset('images/El-Wensh.jpeg'),
         handle: 'El-Wensh',
         externalUrl: 'https://www.facebook.com/share/p/1AQgRPbUch',
         en: {
@@ -1063,7 +1065,7 @@ export const portfolioData = {
       {
         id: 'post-wahet-atta-allah',
         format: 'Facebook Post',
-        image: '/images/Wahet Atta allah.jpeg',
+        image: asset('images/Wahet Atta allah.jpeg'),
         handle: 'Wahet Atta Allah',
         externalUrl: 'https://www.facebook.com/share/p/18vWbQaMu4',
         en: {
