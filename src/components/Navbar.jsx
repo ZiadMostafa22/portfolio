@@ -28,14 +28,6 @@ export default function Navbar() {
         </ul>
 
         <div className="nav-right">
-          <a
-            href="#contact"
-            className="btn btn-pink nav-cta-desktop"
-            style={{ padding: '9px 18px', fontSize: '0.82rem' }}
-          >
-            Let&apos;s Talk
-          </a>
-
           <button
             type="button"
             className="mobile-toggle"
@@ -58,14 +50,6 @@ export default function Navbar() {
             {item.label}
           </a>
         ))}
-        <a
-          href="#contact"
-          className="btn btn-pink"
-          onClick={() => setMenuOpen(false)}
-          style={{ marginTop: '4px' }}
-        >
-          Let&apos;s Talk
-        </a>
       </div>
     </div>
   );

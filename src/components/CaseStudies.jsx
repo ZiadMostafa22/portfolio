@@ -40,8 +40,8 @@ export default function CaseStudies({ lang }) {
         </h2>
         <p className="section-sub">
           {lang === 'en'
-            ? 'How I helped neighborhood cafés, restaurants, and local boutiques grow from quiet feeds into booked-out favorites.'
-            : 'كيف ساعدت كافيهات ومطاعم ومتاجر محلية على الانتقال من صفحات هادئة إلى أماكن مفضلة ومليئة بالطلبات.'}
+            ? 'How I helped local restaurants grow from quiet feeds into active, high-engagement pages.'
+            : 'كيف ساعدت مطاعم محلية على الانتقال من صفحات هادئة إلى صفحات نشطة ومليئة بالتفاعل.'}
         </p>
 
         <div className="campaigns-grid">
@@ -137,21 +137,6 @@ export default function CaseStudies({ lang }) {
 
               <div
                 style={{
-                  marginTop: '16px',
-                  padding: '16px 18px',
-                  background: 'var(--bg-soft)',
-                  borderRadius: '14px',
-                  fontFamily: 'var(--serif)',
-                  fontStyle: lang === 'en' ? 'italic' : 'normal',
-                  fontSize: '1.25rem',
-                  color: 'var(--pink-hover)',
-                }}
-              >
-                “{selected[lang].insight}”
-              </div>
-
-              <div
-                style={{
                   display: 'grid',
                   gridTemplateColumns: 'repeat(3, 1fr)',
                   gap: '12px',
@@ -195,30 +180,6 @@ export default function CaseStudies({ lang }) {
                     {selected[lang].strategy}
                   </p>
                 </div>
-              </div>
-
-              <h4 style={{ fontWeight: 800, marginBottom: '10px' }}>
-                {lang === 'en' ? 'Deliverables' : 'ما تم تنفيذه'}
-              </h4>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '8px' }}>
-                {selected[lang].deliverables.map((d) => (
-                  <div
-                    key={d}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: '8px',
-                      background: 'var(--bg-lavender)',
-                      padding: '10px 13px',
-                      borderRadius: '10px',
-                      fontSize: '0.86rem',
-                      fontWeight: 600,
-                    }}
-                  >
-                    <CheckCircle2 size={15} color="#ff3b7f" style={{ flexShrink: 0 }} />
-                    <span>{d}</span>
-                  </div>
-                ))}
               </div>
             </div>
           </div>

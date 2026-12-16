@@ -43,7 +43,7 @@ export const portfolioData = {
       links: {
         li: 'LinkedIn',
         em: 'Email',
-        cv: 'Resume / CV',
+        cv: 'CV',
       },
       about: {
         num: '02',
@@ -201,19 +201,19 @@ export const portfolioData = {
       items: [
         {
           id: 1,
-          tag: 'A / Strategy',
+          tag: '1 / Strategy',
           title: 'Content & Feed Strategy',
           summary:
-            'Monthly content calendars, visual grid direction, and brand tone crafted specifically for restaurants, cafés, and retail shops.',
+            'Growing page reach and engagement through catchy content ideas, hooks, and posts that spark real interaction.',
           bullets: [
             'Monthly Content Calendars',
-            'Instagram Grid Aesthetics',
-            'Brand Voice & Copywriting',
+            'Catchy Hooks & Engaging Copy',
+            'Reach & Engagement Growth',
             'Seasonal & Offer Campaigns',
             'Competitor & Trend Audits',
           ],
           quote: 'Every post has a job: make them <b>save, share, or crave.</b>',
-          how: 'I build tailored monthly calendars for each shop or restaurant—never copy-paste templates. We plan hero menu drops, weekend vibes, customer stories, and flash promos ahead of time so your page never goes quiet.',
+          how: 'I focus on boosting page reach and driving real engagement by crafting catchy, scroll-stopping posts and Reels that spark comments, shares, and saves—turning casual scrollers into active followers and customers.',
           flow: [
             ['Audit', 'Review current grid, insights & competitors'],
             ['Pillars', 'Set 4 content buckets tailored to your crowd'],
@@ -234,42 +234,8 @@ export const portfolioData = {
           tools: 'PowerPoint · Canva · Word · Meta',
         },
         {
-          id: 2,
-          tag: 'B / Video',
-          title: 'Reels & Video Production',
-          summary:
-            'From viral hooks and storyboards to on-location iPhone/camera shoots, trendy transitions, and snappy CapCut edits.',
-          bullets: [
-            'Viral Hook Scripting',
-            'On-Location Food & Shop Shoots',
-            'CapCut & Sound Sync Editing',
-            'POV & Storytelling Reels',
-            'Behind-the-Scenes Mini Vlogs',
-          ],
-          quote: 'People don’t skip stories that <b>feel real and appetizing.</b>',
-          how: 'I plan the shot list, direct the shoot inside your restaurant or store, capture close-up textures and genuine reactions, and edit rhythmic Reels synced to trending audio so viewers watch till the end.',
-          flow: [
-            ['Hook', 'Write 3-second visual + text openers'],
-            ['Shot List', 'Angles, lighting & hero products'],
-            ['Shoot Day', 'Fast 2-hour on-site batch filming'],
-            ['Edit', 'Snappy cuts, captions & color tone'],
-            ['Publish', 'Optimal timing + cover thumbnail'],
-          ],
-          deliverables: [
-            ['Reel Scripts & Hook Variants', 'Production Doc'],
-            ['12–16 Edited Vertical Videos/mo', '9:16 MP4'],
-            ['Branded Reel Covers', 'IG Grid Kit'],
-            ['Trending Audio Watchlist', 'Weekly Drop'],
-          ],
-          proof: [
-            ['395K', 'Top reel', 'Wahet Atta Allah on Facebook', 1],
-            ['262K', 'Clash Burger', 'Second-highest reel in the gallery', 2],
-          ],
-          tools: 'CapCut · Canva · Meta',
-        },
-        {
           id: 3,
-          tag: 'C / Community',
+          tag: '2 / Community',
           title: 'Community & Engagement',
           summary:
             'Warm DM & comment management that turns followers into regulars.',
@@ -299,7 +265,7 @@ export const portfolioData = {
         },
         {
           id: 4,
-          tag: 'D / Growth',
+          tag: '3 / Growth',
           title: 'Paid Social & Campaigns',
           summary:
             'Seasonal launches, grand openings, and Meta Ads boosting winning Reels to bring local foot traffic and online orders.',
@@ -624,7 +590,7 @@ export const portfolioData = {
           'Delivered a high-engagement Facebook feed post for Dragon Burger that generated 2.5K likes from local food lovers.',
         highlight: '2.5K Post Likes',
         storyChallenge: 'Driving strong organic reactions on a static Facebook post.',
-        storyStrategy: 'Hero product visual crafted for maximum feed stopping power.',
+        storyStrategy: 'Joking with followers + telling a funny story to spark comments and shares.',
         storyImpact: '2.5K likes on the published Facebook post.',
         facts: [
           { label: 'Client', value: 'Dragon Burger' },
@@ -637,7 +603,7 @@ export const portfolioData = {
         challenge:
           'Static feed posts often receive lower engagement than video unless the visual immediately triggers cravings.',
         strategy:
-          'Centered the post around a bold Dragon Burger visual built to earn quick reactions and shares in the Facebook feed.',
+          'Used humor and joked directly with followers while telling a funny story around the post—sparking comments, shares, and 2.5K likes.',
         results: [
           { num: '2.5K', label: 'Facebook Post Likes' },
           { num: '#1', label: 'Top Post in Portfolio' },
@@ -712,7 +678,6 @@ export const portfolioData = {
         results: [
           { num: '100K', label: 'Facebook Reel Views' },
           { num: '449', label: 'Feed Post Likes' },
-          { num: '2', label: 'Active Formats' },
         ],
         deliverables: [
           '100K-View Facebook Reel',
@@ -1126,20 +1091,11 @@ export const portfolioData = {
         {
           date: 'Featured Work',
           company: 'Local Restaurant Pages · Facebook',
-          role: 'Social Media Manager & Reels Creator',
-          desc: 'Managed Facebook Reels and feed post production across 8 local restaurant pages, generating 947.5K combined Reel views and 3K+ likes on featured posts.',
+          role: 'Social Media Manager',
+          desc: 'Managed social media content for local restaurant pages on Facebook: Wahet Atta Allah, Clash Burger, El-Wensh, Pizza Over, Eskimo, Broastaky, Abo Elkhier, and Dragon Burger.',
           clients: [
             { tag: 'Top Reels', val: 'Wahet Atta Allah (395K) · Clash Burger (262K) · El-Wensh (100K)' },
             { tag: 'More Pages', val: 'Pizza Over (78K) · Eskimo (70.3K) · Broastaky (23.2K) · Abo Elkhier (19K)' },
-          ],
-        },
-        {
-          date: 'Feed Content',
-          company: 'Static Posts & Visual Storytelling',
-          role: 'Facebook Feed & Visual Content',
-          desc: 'Produced appetite-driven static feed posts for local F&B brands, led by Dragon Burger (2.5K likes), El-Wensh (449 likes), and Wahet Atta Allah (75 likes).',
-          clients: [
-            { tag: 'Posts', val: 'Dragon Burger (2.5K likes) · El-Wensh (449 likes) · Wahet Atta Allah (75 likes)' },
           ],
         },
       ],

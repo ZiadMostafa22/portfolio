@@ -197,11 +197,6 @@ export default function ExperienceAndContact({ lang }) {
             <strong style={{ color: 'var(--ink)' }}>{p.fullName}</strong> ·{' '}
             {lang === 'en' ? 'Social Media Manager' : 'مديرة منصات السوشيال ميديا'}
           </div>
-          <div>
-            {lang === 'en'
-              ? 'Edit all texts, videos & posts in src/data/portfolioData.js'
-              : 'لتعديل النصوص والفيديوهات والبوستات: src/data/portfolioData.js'}
-          </div>
         </div>
       </footer>
     </>
