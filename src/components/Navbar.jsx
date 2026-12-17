@@ -16,7 +16,7 @@ export default function Navbar() {
       <nav className="nav-pill" aria-label="Main Navigation">
         <a href="#top" className="brand-logo">
           <Sparkles size={17} className="brand-heart" />
-          <span>logy.social</span>
+          <span>logy</span>
         </a>
 
         <ul className="nav-menu">

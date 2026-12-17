@@ -22,7 +22,7 @@ export const portfolioData = {
     avatar: asset('images/lojy.jpeg'),
     email: 'logingad1@gmail.com',
     phone: '01272910703',
-    cvUrl: asset('login-cv.pdf'),
+    cvUrl: asset('logy-gad.pdf'),
     linkedinHandle: 'in/login-gad',
     linkedinUrl:
       'https://www.linkedin.com/in/login-gad-391a02327?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
