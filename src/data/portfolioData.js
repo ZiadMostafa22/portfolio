@@ -1057,8 +1057,8 @@ export const portfolioData = {
         en: {
           title: 'Dragon Burger — Feed Post',
           caption:
-            'High-engagement Facebook feed post for Dragon Burger, earning 2.5K likes. Click below to view the original post on Facebook.',
-          reach: 'Facebook Post',
+            'High-engagement Facebook feed post for Dragon Burger, earning 2.5K likes and 478 comments. Click below to view the original post on Facebook.',
+          reach: '478 Comments',
           saves: '2.5K Likes',
         },
         ar: {
@@ -1078,8 +1078,8 @@ export const portfolioData = {
         en: {
           title: 'Pizza Over — Feed Post',
           caption:
-            'Viral Facebook feed post for Pizza Over that achieved high organic reach, 1K likes, and 156 comments. Click below to view it on Facebook.',
-          reach: 'High Reach · 156 Comments',
+            'Facebook feed post for Pizza Over that earned 1K likes and 156 comments. Click below to view it on Facebook.',
+          reach: '156 Comments',
           saves: '1K Likes',
         },
         ar: {
@@ -1099,8 +1099,8 @@ export const portfolioData = {
         en: {
           title: 'El-Wensh — Feed Post',
           caption:
-            'Facebook feed post for El-Wensh restaurant page, receiving 449 likes. Click below to view the original post on Facebook.',
-          reach: 'Facebook Post',
+            'Facebook feed post for El-Wensh restaurant page, receiving 449 likes and 2.1K comments. Click below to view the original post on Facebook.',
+          reach: '2.1K Comments',
           saves: '449 Likes',
         },
         ar: {
@@ -1120,8 +1120,8 @@ export const portfolioData = {
         en: {
           title: 'Wahet Atta Allah — Feed Post',
           caption:
-            'Facebook feed post for Wahet Atta Allah, earning 75 likes alongside the page’s 395K-view Reel. Click below to open it on Facebook.',
-          reach: 'Facebook Post',
+            'Facebook feed post for Wahet Atta Allah, earning 75 likes and 681 comments alongside the page’s 395K-view Reel. Click below to open it on Facebook.',
+          reach: '681 Comments',
           saves: '75 Likes',
         },
         ar: {
