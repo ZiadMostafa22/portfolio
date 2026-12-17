@@ -16,7 +16,6 @@ const brands = [
   { name: 'Pochinki', image: asset('images/brands/pochinki.jpg') },
   { name: 'Armada', image: asset('images/brands/armada.jpg') },
   { name: 'Marbello', image: asset('images/brands/marbello.jpg') },
-  { name: 'Mkrkb', image: asset('images/brands/mkrkb logo.jpg') },
 ];
 
 export default function BrandsGallery() {
