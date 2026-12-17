@@ -51,7 +51,7 @@ export const portfolioData = {
         titlePrefix: 'Who ',
         titleEm: 'is',
         titleSuffix: ' behind the feed',
-        badgeLeft: '947.5K Reel Views',
+        badgeLeft: '1.05M+ Reel Views',
         badgeRight: 'F&B & Retail Specialist',
         leadBefore: "A creative storyteller's eye, ",
         leadEm: 'driven by trends and sales.',
@@ -229,7 +229,7 @@ export const portfolioData = {
           ],
           proof: [
             ['8', 'Pages in this portfolio', 'Local restaurant pages on Facebook', 1],
-            ['947.5K', 'Combined reel views', 'Across the seven Facebook reels', 2],
+            ['1.05M+', 'Combined reel views', 'Across the nine Facebook reels', 2],
           ],
           tools: 'PowerPoint · Canva · Word · Meta',
         },
@@ -286,8 +286,8 @@ export const portfolioData = {
             ['Monthly Growth Scorecard', 'PDF Report'],
           ],
           proof: [
-            ['7', 'Facebook reels', 'Published for restaurant pages', 4],
-            ['3', 'Feed posts', 'Dragon Burger, El-Wensh, and Wahet Atta Allah', 4],
+            ['9', 'Facebook reels', 'Published for client pages', 4],
+            ['4', 'Feed posts', 'Dragon Burger, Pizza Over, El-Wensh & Wahet Atta Allah', 4],
           ],
           tools: 'Meta · PowerPoint · Canva',
         },
@@ -434,7 +434,7 @@ export const portfolioData = {
   caseStudies: [
     {
       id: 1,
-      image: asset('images/Wahet Atta allah.jpeg'),
+      image: asset('images/brands/wahet attalah.jpg'),
       year: '2026',
       en: {
         client: 'Wahet Atta Allah',
@@ -461,7 +461,6 @@ export const portfolioData = {
         results: [
           { num: '395K', label: 'Facebook Reel Views' },
           { num: '75', label: 'Feed Post Likes' },
-          { num: '#1', label: 'Top Reel in Portfolio' },
         ],
         deliverables: [
           'Facebook Reel Production & Edit',
@@ -507,7 +506,7 @@ export const portfolioData = {
     },
     {
       id: 2,
-      image: asset('images/thumbs/clash-burger.jpg'),
+      image: asset('images/brands/clashburger.jpg'),
       year: '2026',
       en: {
         client: 'Clash Burger',
@@ -533,7 +532,6 @@ export const portfolioData = {
           'Led with immediate food close-ups and tight cuts tailored for vertical mobile viewing on Facebook Reels.',
         results: [
           { num: '262K', label: 'Facebook Reel Views' },
-          { num: '#2', label: 'Portfolio Reel Rank' },
           { num: '9:16', label: 'Vertical Reel Format' },
         ],
         deliverables: [
@@ -580,7 +578,7 @@ export const portfolioData = {
     },
     {
       id: 3,
-      image: asset('images/Dragon Burger.jpeg'),
+      image: asset('images/brands/dragon.jpg'),
       year: '2026',
       en: {
         client: 'Dragon Burger',
@@ -606,7 +604,6 @@ export const portfolioData = {
           'Used humor and joked directly with followers while telling a funny story around the post—sparking comments, shares, and 2.5K likes.',
         results: [
           { num: '2.5K', label: 'Facebook Post Likes' },
-          { num: '#1', label: 'Top Post in Portfolio' },
           { num: 'FB', label: 'Native Feed Placement' },
         ],
         deliverables: [
@@ -651,7 +648,7 @@ export const portfolioData = {
     },
     {
       id: 4,
-      image: asset('images/El-Wensh.jpeg'),
+      image: asset('images/brands/wensh.jpg'),
       year: '2026',
       en: {
         client: 'El-Wensh',
@@ -734,9 +731,9 @@ export const portfolioData = {
       titleSuffix: ' feed posts',
       subtitle:
         'Real Facebook Reels and feed posts managed for local restaurant pages. Watch a quick clip preview inside the player, then tap the link to watch the full Reel or post on Facebook.',
-      tabAll: 'All Content (10)',
-      tabReels: 'Facebook Reels (7)',
-      tabPosts: 'Facebook Posts (3)',
+      tabAll: 'All Content (13)',
+      tabReels: 'Facebook Reels (9)',
+      tabPosts: 'Facebook Posts (4)',
     },
     ar: {
       num: '06',
@@ -761,7 +758,7 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1Fq8NnuXvm',
         en: {
           client: 'Wahet Atta Allah',
-          title: 'Wahet Atta Allah — Featured Restaurant Reel',
+          title: 'Wahet Atta Allah — Reel',
           hook: '“Watch the preview clip, then jump straight to Facebook for the full Reel.”',
           caption:
             'Top-performing Facebook Reel for Wahet Atta Allah, reaching 395K organic views from local food lovers.',
@@ -794,7 +791,7 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1APCbVdC2g',
         en: {
           client: 'Clash Burger',
-          title: 'Clash Burger — Viral Burger Reel',
+          title: 'Clash Burger — Reel',
           hook: '“Preview the first seconds here and watch the full burger drop on Facebook.”',
           caption:
             'Second-highest performing Facebook Reel in the gallery with 262K views for Clash Burger.',
@@ -827,10 +824,10 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1AB9GKDvAW',
         en: {
           client: 'El-Wensh',
-          title: 'El-Wensh — Grill & Kitchen Reel',
+          title: 'El-Wensh — Reel',
           hook: '“Catch the opening preview, then open the full Reel directly on Facebook.”',
           caption:
-            'Facebook Reel produced for El-Wensh restaurant page, hitting 100K views.',
+            'The hook was designed so the presenter comes across as warm and friendly to immediately catch the customer’s attention, hitting 100K views on Facebook.',
           metrics: [
             { label: 'Views', val: '100K' },
             { label: 'Platform', val: 'Facebook' },
@@ -839,14 +836,47 @@ export const portfolioData = {
         },
         ar: {
           client: 'الونش',
-          title: 'الونش — ريل مطعم ومشاوي',
+          title: 'الونش — ريل',
           hook: '«شاهد بداية الريل هنا واضغط لمتابعة باقي الفيديو على فيسبوك.»',
           caption:
-            'ريل فيسبوك لصفحة مطعم الونش وحقق 100 ألف مشاهدة.',
+            'الهوك اتعمل بحيث اللي بيقدم الفيديو يظهر بأسلوب فريندلي ولطيف يجذب انتباه الزبون، وحقق 100 ألف مشاهدة.',
           metrics: [
             { label: 'المشاهدات', val: '100K' },
             { label: 'المنصة', val: 'Facebook' },
             { label: 'النوع', val: 'Reel' },
+          ],
+        },
+      },
+      {
+        id: 'reel-mkrkb',
+        platform: 'Facebook',
+        views: '108K Views',
+        thumb: asset('images/thumbs/mkrkb thumb .jpeg'),
+        videoUrl: asset('videos/mkrkb reel.mp4'),
+        previewSeconds: 10,
+        externalUrl: 'https://www.facebook.com/share/r/1A3aeMiugy',
+        en: {
+          client: 'Mkrkb',
+          title: 'Mkrkb — Reel',
+          hook: '“Watch the preview clip, then jump straight to Facebook for the full Reel.”',
+          caption:
+            'High-performing Facebook Reel for Mkrkb, reaching 108K views and 1K likes.',
+          metrics: [
+            { label: 'Views', val: '108K' },
+            { label: 'Likes', val: '1K' },
+            { label: 'Platform', val: 'Facebook' },
+          ],
+        },
+        ar: {
+          client: 'مكركب',
+          title: 'مكركب — ريل',
+          hook: '«شاهد المعاينة وكمّل الريل على فيسبوك.»',
+          caption:
+            'ريل فيسبوك لصفحة مكركب حقق 108 ألف مشاهدة وألف لايك.',
+          metrics: [
+            { label: 'المشاهدات', val: '108K' },
+            { label: 'اللايكات', val: '1K' },
+            { label: 'المنصة', val: 'Facebook' },
           ],
         },
       },
@@ -860,7 +890,7 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1AKzYngLYi',
         en: {
           client: 'Pizza Over',
-          title: 'Pizza Over — Hot Slice Reel',
+          title: 'Pizza Over — Reel',
           hook: '“Preview the clip here — tap the link to watch the full Reel on Facebook.”',
           caption:
             'Facebook Reel crafted for Pizza Over, reaching 78K views.',
@@ -893,7 +923,7 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1FEHPjabCW',
         en: {
           client: 'Eskimo',
-          title: 'Eskimo — Dessert & Treats Reel',
+          title: 'Eskimo — Reel',
           hook: '“Watch the preview snippet and continue on Facebook for the full Reel.”',
           caption:
             'Facebook Reel produced for Eskimo, earning 70.3K views.',
@@ -926,10 +956,10 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1EFzkxLMW6',
         en: {
           client: 'Broastaky',
-          title: 'Broastaky — Crispy Chicken Reel',
+          title: 'Broastaky — Reel',
           hook: '“Watch the opening seconds and tap the link to watch the full Reel on Facebook.”',
           caption:
-            'Facebook Reel for Broastaky, generating 23.2K views.',
+            'Created for Sham El-Nessim — an occasion you can’t miss. Staying present on every seasonal occasion helps customers feel close to the brand.',
           metrics: [
             { label: 'Views', val: '23.2K' },
             { label: 'Platform', val: 'Facebook' },
@@ -959,7 +989,7 @@ export const portfolioData = {
         externalUrl: 'https://www.facebook.com/share/r/1EHhrKYFua',
         en: {
           client: 'Abo Elkhier',
-          title: 'Abo Elkhier — Restaurant Promo Reel',
+          title: 'Abo Elkhier — Reel',
           hook: '“Preview the clip here and open Facebook to view the complete Reel.”',
           caption:
             'Facebook Reel for Abo Elkhier page, reaching 19K views.',
@@ -982,6 +1012,39 @@ export const portfolioData = {
           ],
         },
       },
+      {
+        id: 'reel-doc-amira',
+        platform: 'Facebook',
+        views: '1.1K Views',
+        thumb: asset('images/thumbs/doctor.jpeg'),
+        videoUrl: asset('videos/doc amira hassan reel.mp4'),
+        previewSeconds: 10,
+        externalUrl: 'https://www.facebook.com/share/r/1A4xj6L3Rq',
+        en: {
+          client: 'Doc Amira Hassan Clinic',
+          title: 'Doc Amira Hassan Clinic — Reel',
+          hook: '“Watch the preview clip, then jump straight to Facebook for the full Reel.”',
+          caption:
+            'Facebook Reel produced for Doc Amira Hassan Clinic, reaching 1.1K views.',
+          metrics: [
+            { label: 'Views', val: '1.1K' },
+            { label: 'Platform', val: 'Facebook' },
+            { label: 'Format', val: 'Reel' },
+          ],
+        },
+        ar: {
+          client: 'عيادة د. أميرة حسن',
+          title: 'عيادة د. أميرة حسن — ريل',
+          hook: '«شاهد المعاينة وكمّل الريل على فيسبوك.»',
+          caption:
+            'ريل فيسبوك لعيادة د. أميرة حسن وحقق 1.1 ألف مشاهدة.',
+          metrics: [
+            { label: 'المشاهدات', val: '1.1K' },
+            { label: 'المنصة', val: 'Facebook' },
+            { label: 'النوع', val: 'Reel' },
+          ],
+        },
+      },
     ],
 
     posts: [
@@ -992,7 +1055,7 @@ export const portfolioData = {
         handle: 'Dragon Burger',
         externalUrl: 'https://www.facebook.com/share/p/1AEK3cqfW8',
         en: {
-          title: 'Dragon Burger — Featured Feed Post',
+          title: 'Dragon Burger — Feed Post',
           caption:
             'High-engagement Facebook feed post for Dragon Burger, earning 2.5K likes. Click below to view the original post on Facebook.',
           reach: 'Facebook Post',
@@ -1007,13 +1070,34 @@ export const portfolioData = {
         },
       },
       {
+        id: 'post-pizza-over',
+        format: 'Facebook Post',
+        image: asset('images/brands/pizza over.jpeg'),
+        handle: 'Pizza Over',
+        externalUrl: 'https://www.facebook.com/share/p/1JrJDagVAR',
+        en: {
+          title: 'Pizza Over — Feed Post',
+          caption:
+            'Viral Facebook feed post for Pizza Over that achieved high organic reach, 1K likes, and 156 comments. Click below to view it on Facebook.',
+          reach: 'High Reach · 156 Comments',
+          saves: '1K Likes',
+        },
+        ar: {
+          title: 'بيتزا أوفر — بوست فيسبوك',
+          caption:
+            'بوست فيسبوك لصفحة بيتزا أوفر حقق ريتش عالي، 1K لايك و156 كومنت.',
+          reach: 'ريتش عالي · 156 كومنت',
+          saves: '1K لايك',
+        },
+      },
+      {
         id: 'post-el-wensh',
         format: 'Facebook Post',
         image: asset('images/El-Wensh.jpeg'),
         handle: 'El-Wensh',
         externalUrl: 'https://www.facebook.com/share/p/1AQgRPbUch',
         en: {
-          title: 'El-Wensh — Mixed Grill Feed Post',
+          title: 'El-Wensh — Feed Post',
           caption:
             'Facebook feed post for El-Wensh restaurant page, receiving 449 likes. Click below to view the original post on Facebook.',
           reach: 'Facebook Post',
@@ -1034,7 +1118,7 @@ export const portfolioData = {
         handle: 'Wahet Atta Allah',
         externalUrl: 'https://www.facebook.com/share/p/18vWbQaMu4',
         en: {
-          title: 'Wahet Atta Allah — Restaurant Feed Post',
+          title: 'Wahet Atta Allah — Feed Post',
           caption:
             'Facebook feed post for Wahet Atta Allah, earning 75 likes alongside the page’s 395K-view Reel. Click below to open it on Facebook.',
           reach: 'Facebook Post',
@@ -1059,10 +1143,10 @@ export const portfolioData = {
       titleEm: 'numbers',
       titleSuffix: '',
       items: [
-        { num: '947.5K', label: 'Combined views across 7 Facebook Reels' },
-        { num: '3K+', label: 'Total likes across the 3 featured Facebook posts' },
+        { num: '1.05M+', label: 'Combined views across 9 Facebook Reels' },
+        { num: '4K+', label: 'Total likes across the 4 featured Facebook posts' },
         { num: '395K', label: 'Top single Reel performance (Wahet Atta Allah)' },
-        { num: '8', label: 'Local restaurant pages featured in this portfolio' },
+        { num: '15+', label: 'Pages & brands featured in this portfolio' },
       ],
     },
     ar: {

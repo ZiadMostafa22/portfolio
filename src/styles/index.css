@@ -1377,6 +1377,140 @@ html[dir='rtl'] .ticker-track {
   background: rgba(255, 233, 125, 0.12);
 }
 
+/* About Section */
+.about-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 42px;
+  box-shadow: var(--shadow-card);
+}
+
+.about-header {
+  max-width: 72ch;
+}
+
+.about-lead {
+  color: var(--ink-soft);
+  font-size: 1.06rem;
+  line-height: 1.75;
+  margin-top: 14px;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.about-pillar {
+  background: var(--bg-soft);
+  border: 1px solid rgba(255, 59, 127, 0.14);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+
+.about-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--pink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.about-pillar h3 {
+  font-family: var(--display);
+  font-size: 1.06rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.about-pillar p {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+/* Brands Gallery Section */
+.brands-gallery-section {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+
+.brands-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.brand-gallery-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.brand-gallery-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+  box-shadow: var(--shadow-soft);
+}
+
+.brand-gallery-img {
+  aspect-ratio: 1 / 1;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.brand-gallery-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.brand-gallery-card:hover .brand-gallery-img img {
+  transform: scale(1.05);
+}
+
+.brand-gallery-name {
+  padding: 12px 14px;
+  font-family: var(--display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-align: center;
+  color: var(--ink);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 960px) {
+  .about-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .brands-gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-card {
+    padding: 26px 20px;
+  }
+
+  .brands-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 .timeline-bullets {
   list-style: none;
   display: flex;

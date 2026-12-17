@@ -16,6 +16,16 @@ export default function Hero({ lang }) {
           'Eskimo',
           'Broastaky',
           'Abo Elkhier',
+          'Mkrkb',
+          'Momo',
+          'Batot',
+          'Cheese Attack',
+          'WTF',
+          'Pochinki',
+          'Wesaya',
+          'Armada',
+          'Nour Cafe',
+          'Kebda 2 Go',
         ]
       : [
           'واحة عطا الله',
@@ -87,7 +97,7 @@ export default function Hero({ lang }) {
 
             <div className="collage-side">
               <div className="mini-stat-card">
-                <div className="mini-stat-num">947.5K</div>
+                <div className="mini-stat-num">1.05M+</div>
                 <div className="mini-stat-lbl">
                   {lang === 'en' ? 'Facebook Reel Views' : 'مشاهدات ريلز فيسبوك'}
                 </div>
@@ -95,7 +105,7 @@ export default function Hero({ lang }) {
 
               <div className="mini-stat-card" style={{ background: 'var(--bg-lavender)' }}>
                 <div className="mini-stat-num" style={{ color: '#6b46e5' }}>
-                  8 Pages
+                  15+ Pages
                 </div>
                 <div className="mini-stat-lbl">
                   {lang === 'en' ? 'Local Restaurant Pages' : 'صفحات مطاعم محلية'}
