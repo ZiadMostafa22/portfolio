@@ -17,15 +17,15 @@ export default function ExperienceAndContact({ lang }) {
       ? [
           {
             quote:
-              'Wahet Atta Allah led the Facebook Reels lineup with 395K views, followed by Clash Burger at 262K views and El-Wensh at 100K views — reaching 947.5K combined Reel views across 7 videos.',
+              'Wahet Atta Allah led the Facebook Reels lineup with 395K views, followed by Clash Burger at 262K views and Mkrkb at 108K views — reaching 1.05M+ combined Reel views across 9 videos.',
             name: 'Top Facebook Reels',
-            role: '7 Reels · 947.5K Combined Views',
+            role: '9 Reels · 1.05M+ Combined Views',
           },
           {
             quote:
-              'On the feed side, Dragon Burger earned 2.5K likes on Facebook, alongside 449 likes for El-Wensh and 75 likes for Wahet Atta Allah.',
+              'On the feed side, Dragon Burger earned 2.5K likes on Facebook, alongside 1K likes for Pizza Over, 449 likes for El-Wensh, and 75 likes for Wahet Atta Allah.',
             name: 'Featured Facebook Posts',
-            role: '3 Posts · 3K+ Combined Likes',
+            role: '4 Posts · 4K+ Combined Likes',
           },
         ]
       : [
